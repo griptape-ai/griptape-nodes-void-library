@@ -160,7 +160,7 @@ After rebooting, re-run the workflow. The same fix applies to Pass 2.
 
 - [VOID Model GitHub](https://github.com/Netflix/void-model)
 - [Griptape Nodes Documentation](https://docs.griptapenodes.com/)
-- [Griptape Discord](https://discord.gg/griptape)
+- [Griptape Discord](https://discord.com/invite/rpWWNmgGv9)
 
 ## License
 
